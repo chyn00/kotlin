@@ -1,0 +1,89 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Kotlin ###
+.kotlin
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+.Spotlight-V100
+.Trashes
+.fseventsd
+._*
+
+# =========================
+# IntelliJ / JetBrains IDEs
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+# IntelliJ 런 설정 공유 안 할 거면 .run 도 제외
+.run/
+
+# =========================
+# Kotlin / Java / Gradle
+# =========================
+/build/
+/out/
+.gradle/
+.kotlinc/
+.konan/
+
+# Kotlin/JS(쓰는 경우)
+node_modules/
+dist/
+
+# =========================
+# Logs / misc
+# =========================
+*.log
+*.swp
+*.swo
+
+# =========================
+# ENV / local secrets (선택)
+# =========================
+.env
+.env.*
+
