@@ -9,6 +9,11 @@ class TestController {
 
     @GetMapping("/hello")
     fun hello(@RequestParam name: String): String {
-        return "Hello, $name!";
+
+        val names = mutableListOf("john", "jane", "david")
+
+        return "안녕 $name, ${names.joinToString(", ")} 만나서 반가워!"
     }
+
+
 }
