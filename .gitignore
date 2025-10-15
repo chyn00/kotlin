@@ -87,3 +87,7 @@ dist/
 .env
 .env.*
 
+# Local application configuration(local파일 업로드 불가)
+**/application-local.yml
+**/application-local.yaml
+**/application-local.properties
